@@ -1,0 +1,34 @@
+{
+    "Course Code":{
+        "0":"C/1001/2026",
+        "1":"C/1002/2026",
+        "2":"C/1003/2026",
+        "3":"C/1004/2026",
+        "4":"C/1005/2026",
+        "5":"C/1006/2026"
+    },
+    "Course Title":{
+        "0":"Artificial Intelligence",
+        "1":"Web Development",
+        "2":"Python Programming",
+        "3":"Scratch Programming",
+        "4":"Data Science",
+        "5":"Containerization and Orchestration"
+    },
+    "Duration":{
+        "0":"1 Year",
+        "1":"4 Months",
+        "2":"4 Months",
+        "3":"6 Months",
+        "4":"1 Year",
+        "5":"3 Months"
+    },
+    "Trainer":{
+        "0":"Jackson Mwangi",
+        "1":"Elias Kassim",
+        "2":"Elias Kassim",
+        "3":"Elias Kassim",
+        "4":"Jackson Mwangi",
+        "5":"Jackson Mwangi"
+    }
+}
